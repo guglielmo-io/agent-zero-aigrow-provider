@@ -40,8 +40,9 @@ Agent Zero reads the list from `https://aigrow.gg/v1/models`. Model ids have no 
 | `kimi-k3.1-pro` | Kimi |
 
 The full list with per-token prices is public at `https://aigrow.gg/v1/models` (no key needed) and on
-[aigrow.gg/ai-api](https://aigrow.gg/ai-api). Each model is checked against its maker's own endpoint with a
-public script; the results are at [aigrow.gg/ai-api/genuine-models](https://aigrow.gg/ai-api/genuine-models).
+[aigrow.gg/ai-api](https://aigrow.gg/ai-api). Dated model checks are at
+[aigrow.gg/ai-api/genuine-models](https://aigrow.gg/ai-api/genuine-models): Claude was compared with Anthropic's API,
+the other models it covers with the same model through OpenRouter.
 
 ## Security and footprint
 
