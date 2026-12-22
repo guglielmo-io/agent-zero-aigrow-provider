@@ -33,8 +33,8 @@ Agent Zero reads the list from `https://aigrow.gg/v1/models`. Model ids have no 
 | Model | Family |
 |---|---|
 | `claude-haiku-5.5`, `claude-sonnet-5.5`, `claude-opus-5.5` | Anthropic Claude |
-| `gpt-6.2-sol`, `gpt-6.2-astra` | OpenAI GPT |
-| `gemini-4-neon`, `gemini-3.8-flash` | Google Gemini |
+| `gpt-6.2-sol`, `gpt-6.3-astra` | OpenAI GPT |
+| `gemini-helium`, `gemini-4-neon`, `gemini-3.8-flash` | Google Gemini |
 | `grok-4.7` | xAI Grok |
 | `qwen3.8-max` | Qwen |
 | `kimi-k3.1-pro` | Kimi |
